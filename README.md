@@ -5,7 +5,7 @@
 **A logging protocol for developers who ship code they did not write.**
 
 When an AI agent authors most of a codebase, the developer who publishes it still
-carries every obligation that authorship used to imply — the App Store declarations, the
+carries every obligation that authorship used to imply: the App Store declarations, the
 privacy manifest, the terms of service, the answer to "does this do what you say it
 does." Reading every diff is no longer how that obligation gets met. This is a protocol
 for meeting it a different way: standing rules born from caught defects, machine-checkable
@@ -42,7 +42,7 @@ buried.
 
 | artifact | what it holds | cadence |
 |---|---|---|
-| **Session log** | one file per directed working session: what was attempted, what changed, what was verified and by whom | every session, ~2–3 min |
+| **Session log** | one file per directed working session: what was attempted, what changed, what was verified and by whom | every session, ~2-3 min |
 | **Defect ledger** | one row per defect or near-miss, 18 columns, written the turn it is identified | on identification, ~90 s |
 | **Attestation register** | one row per formal promise the product makes to a platform, regulator or user, tracked against ground truth | when a promise or its ground truth moves |
 | **Session index** | the join between logs and rows, plus append-only notes recording anything the schema cannot express | with each log |
@@ -77,8 +77,8 @@ form of evidence that governance is doing anything.
 
 **5. The record is written by the agent and corrected by the human, and that is
 disclosed.** The agent drafts every log and row; the human reviews and corrects before
-anything is written. This is a real conflict of interest — the system under study is
-also the system keeping the notes — and the protocol instruments it (a verbatim
+anything is written. This is a real conflict of interest (the system under study is
+also the system keeping the notes), and the protocol instruments it (a verbatim
 corrections field) rather than pretending it away.
 
 ---
@@ -106,7 +106,7 @@ watched fail is not a gate.
 ## Adopting it
 
 Start with [PROTOCOL.md](PROTOCOL.md). Copy `templates/` into a repository that is *not*
-the repository being studied — the record should be independently publishable, and
+the repository being studied; the record should be independently publishable, and
 keeping it separate stops it from being edited to match the code. Wire
 `scripts/integrity-check.py` into CI on day one, before there is anything for it to
 check; a gate added later is a gate that has never been watched to fail.
