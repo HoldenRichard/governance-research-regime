@@ -10,7 +10,7 @@ A protocol whose only application is by its author is a personal habit with a RE
 That is the honest description of this repository's evidential status today.
 
 - **One operator.** No second person has executed it.
-- **One primary project.** A single production iOS application, plus incidental use on
+- **One primary project.** A single iOS application, plus incidental use on
   adjacent work.
 - **No inter-rater agreement.** The coding scheme in [CODEBOOK.md](CODEBOOK.md) has never
   been applied by an independent coder. Nobody knows whether two people reading the same

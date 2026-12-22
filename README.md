@@ -27,10 +27,10 @@ anything here.
 
 ## Provenance
 
-Developed and run continuously since July 2026 by a single operator on one production
-iOS application. It is still running. The dataset it produces is held privately for the
-duration of the study window and is intended for separate release afterwards, under its
-own identifier.
+Developed and run from July through October 2026 by a single operator on one iOS
+application. Logging has ended. The dataset is held privately and is intended for separate
+release under its own identifier. The study is written up in
+[Governance Without Authorship](https://arxiv.org/abs/2612.11807), a preprint on arXiv.
 
 The protocol has never been executed by anyone other than its author. That is the
 central limitation and it is stated in full in [LIMITATIONS.md](LIMITATIONS.md), not
