@@ -4,14 +4,14 @@ What this protocol is not, stated first rather than buried.
 
 ---
 
-## It has been run by one person, on one project
+## It has been run by one person, mainly on one project
 
 A protocol whose only application is by its author is a personal habit with a README.
 That is the honest description of this repository's evidential status today.
 
 - **One operator.** No second person has executed it.
-- **One primary project.** A single iOS application, plus incidental use on
-  adjacent work.
+- **One primary project.** A single iOS application, plus use on several smaller
+  projects and the study's own records, all by the same operator.
 - **No inter-rater agreement.** The coding scheme in [CODEBOOK.md](CODEBOOK.md) has never
   been applied by an independent coder. Nobody knows whether two people reading the same
   session would produce the same row.

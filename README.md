@@ -27,9 +27,10 @@ anything here.
 
 ## Provenance
 
-Developed and run from July through October 2026 by a single operator on one iOS
-application. Logging has ended. The dataset is held privately and is intended for separate
-release under its own identifier. The study is written up in
+Developed and run from July through October 2026 by a single operator, mainly on one iOS
+application and also on several smaller projects and the study's own records. Logging has
+ended. The dataset is held privately and is intended for separate release under its own
+identifier. The study is written up in
 [Governance Without Authorship](https://arxiv.org/abs/2612.11807), a preprint on arXiv.
 
 The protocol has never been executed by anyone other than its author. That is the
@@ -129,4 +130,17 @@ Releases are archived on Zenodo. Cite the concept DOI
 the latest version) or the specific version you used (v1.0.0:
 [10.5281/zenodo.21987311](https://doi.org/10.5281/zenodo.21987311)).
 Machine-readable metadata is in [CITATION.cff](CITATION.cff). The dataset this
-protocol governs is released separately at study end, with its own DOI.
+protocol governs has not been released; it is intended for separate release with its own DOI.
+
+To cite the study rather than the protocol:
+
+```bibtex
+@misc{mcculloughrichard2026governance,
+  author = {McCullough-Richard, Holden},
+  title = {Governance Without Authorship: Answering for Agent-Built Systems},
+  year = {2026},
+  eprint = {2612.11807},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.SE}
+}
+```
